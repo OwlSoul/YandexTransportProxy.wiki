@@ -12,6 +12,8 @@ https://yandex.ru/maps/213/moscow/?ll=37.634754,55.754007&masstransit[stopId]=st
 | **mode** | Режим отображения, необязателен, подставится автоматически | stop | 
 | **z** | Масштаб, необязателен, подставится автоматически | 19 |
 
+Вызывает методы Masstransit API: **getRouteInfo**, **getLayerRegions**
+
 Минимальный URL для запроса информации об остановке:
 
 https://yandex.ru/maps/213/moscow/?masstransit[stopId]=stop__10187979
