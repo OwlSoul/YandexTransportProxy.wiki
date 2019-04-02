@@ -1,5 +1,9 @@
 # Пример данных, получаемых методом *getStopInfo*
 
+Оригинальная ссылка:
+
+https://yandex.ru/maps/api/masstransit/getStopInfo?ajax=1&csrfToken=64b020c9f2f2cd153b6792ecd9728fdf442fa4dd%3A1552240160670&id=stop__9647487&lang=ru&locale=ru_RU&mode=prognosis&sessionId=1552240160531_146625&uri=ymapsbm1%3A%2F%2Ftransit%2Fstop%3Fid%3Dstop__9647487
+
 Данные содержат координаты остановки, маршруты проходящие через нее, расчетное время прибытия и еще кучу другой информации.
 
 [Открыть в отдельной вкладке](http://owlsoul.biz.tm/YandexTransportProxy/json/getStopInfo.json)
