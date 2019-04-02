@@ -6,7 +6,7 @@
 
 https://yandex.ru/maps/api/masstransit/getLayerRegions?ajax=1&csrfToken=270d428d8fd50ffb0db9ee3d723c8a5013a09f69:1553763906709&sessionId=1553763906583_94867
 
-Данные содержат... что-то... зачем-то... оно что-то делает... наверное. Зачем-то надо. Вот. 
+Данные содержат... что-то... зачем-то... оно что-то делает... наверное. Зачем-то оно надо.
 
 [Открыть в отдельной вкладке](http://owlsoul.biz.tm/YandexTransportProxy/json/getLayerRegions.json)
 
