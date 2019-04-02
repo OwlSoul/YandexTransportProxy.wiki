@@ -13,7 +13,7 @@ https://yandex.ru/maps/?ll=37.529114%2C55.959008&masstransit%5BrouteId%5D=2b6b_4
 
 https://yandex.ru/maps/api/masstransit/getRouteInfo?ajax=1&csrfToken=20efecca34ef214bd7b15da8163e1b0734aa8632%3A1552651717694&locale=ru_RU&routeId=2b6b_4_bus_default&sessionId=1552651717561_661304&skipApplyBounds=true&threadId=2b6bB_4_bus_default
 
-Проход по данной ссылке приведет к ошибке "Invalid CSRF Token", это нормально. Ссылка приведена для демонстрации как оно выполняется в Yandex Masstransit API.
+Проход по данной ссылке приведет к ошибке "Invalid CSRF Token", это нормально. Ссылка приведена для демонстрации как оно выывается в Yandex Masstransit API.
 
 Данные содержат информацию об остановках, входящих в маршрут, и его траекторию. Это самый здоровый и толстый JSON из всех, которые приходят в ответ.
 
