@@ -2,7 +2,18 @@
 
 Оригинальная ссылка: 
 
+**Маршрут:** г. Долгопрудный, Автобус 472 \
+*(id = 203727226)*
+
+*Ссылка на URL маршрута:*
+
+https://yandex.ru/maps/214/dolgoprudniy/?ll=37.521372%2C55.936159&masstransit%5BrouteId%5D=2037272262&masstransit%5BstopId%5D=stop__9688641&masstransit%5BthreadId%5D=2037281383&mode=stop&z=16
+
+*Оригинальная ссылка запроса:*
+
 https://yandex.ru/maps/api/masstransit/getVehiclesInfo?ajax=1&csrfToken=8bb065688304b030e77a06ef214fece2d73c776e%3A1552391981274&ll=37.475349554931725%2C55.89922457623514&locale=ru_RU&routeId=2037272262&sessionId=1552391981167_142319&spn=0.08923195786346838%2C0.0990892795166829&type=bus
+
+Проход по данной ссылке приведет к ошибке "Invalid CSRF Token", это нормально. Ссылка приведена для демонстрации как оно выывается в Yandex Masstransit API.
 
 Данные содержат в основном координаты текущих машин на маршруте, и их траектории движения.
 
