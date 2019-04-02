@@ -1,6 +1,13 @@
 # Пример данных, получаемых методом *getVehiclesInfoWithRegion*
 
-Оригинальная ссылка:
+**Маршрут:** г. Долгопрудный, Автобус 472 \
+*(id = 203727226)*
+
+*Ссылка на URL маршрута:*
+
+https://yandex.ru/maps/214/dolgoprudniy/?ll=37.521372%2C55.936159&masstransit%5BrouteId%5D=2037272262&masstransit%5BstopId%5D=stop__9688641&masstransit%5BthreadId%5D=2037281383&mode=stop&z=16
+
+*Ссылка на URL маршрута:*
 
 https://yandex.ru/maps/api/masstransit/getVehiclesInfoWithRegion?ajax=1&csrfToken=a0d2b5faa91a52ba3fcb94cbe234f8ec983fd5cf%3A1553484307379&lang=ru&ll=37.56351541749997%2C55.764540640753&locale=ru_RU&routeId=2036924571&sessionId=1553484307271_905685&spn=0.14277938099998266%2C0.05619494351852694&type=bus
 
