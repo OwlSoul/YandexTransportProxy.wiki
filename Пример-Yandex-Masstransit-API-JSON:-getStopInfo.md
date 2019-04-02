@@ -2,6 +2,10 @@
 
 Данные содержат координаты остановки, маршруты проходящие через нее, расчетное время прибытия и еще кучу другой информации.
 
+[Открыть в отдельной вкладке](http://owlsoul.biz.tm/YandexTransportProxy/json/getStopInfo.json)
+
+[Посмотреть в Online JSON Viewer](http://jsonviewer.stack.hu/#http://owlsoul.biz.tm/YandexTransportProxy/json/getStopInfo.json)
+
 ```
 {
   "data": {
