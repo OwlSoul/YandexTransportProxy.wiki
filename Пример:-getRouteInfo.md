@@ -2,7 +2,8 @@
 
 Метод вызывается при "клике " на маршрут общественного транспота.\
 
-Маршрут: г. Долгопрудный, Автобус 4 (id = 2b6b_4_bus_default)
+**Маршрут:** г. Долгопрудный, Автобус 4 \
+*(id = 2b6b_4_bus_default)*
 
 https://yandex.ru/maps/?ll=37.529114%2C55.959008&masstransit%5BrouteId%5D=2b6b_4_bus_default&masstransit%5BstopId%5D=stop__9675080&masstransit%5BthreadId%5D=2b6bA_4_bus_default&mode=stop&routeId=2b6b_4_bus_default&z=14
 
