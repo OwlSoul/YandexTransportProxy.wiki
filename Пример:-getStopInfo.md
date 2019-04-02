@@ -1,8 +1,18 @@
 # Пример данных, получаемых методом *getStopInfo*
 
-Оригинальная ссылка:
+**Остановка:** г. Москва, остановка Метро Марьино (северная) \
+*(id = stop__9647487)*
+
+
+*Ссылка на URL маршрута:*
+
+https://yandex.ru/maps/214/dolgoprudniy/?ll=37.505711%2C55.934764&masstransit%5BstopId%5D=stop__9647487&mode=stop&z=15
+
+*Оригинальная ссылка запроса:*
 
 https://yandex.ru/maps/api/masstransit/getStopInfo?ajax=1&csrfToken=64b020c9f2f2cd153b6792ecd9728fdf442fa4dd%3A1552240160670&id=stop__9647487&lang=ru&locale=ru_RU&mode=prognosis&sessionId=1552240160531_146625&uri=ymapsbm1%3A%2F%2Ftransit%2Fstop%3Fid%3Dstop__9647487
+
+Проход по данной ссылке приведет к ошибке "Invalid CSRF Token", это нормально. Ссылка приведена для демонстрации как оно выывается в Yandex Masstransit API.
 
 Данные содержат координаты остановки, маршруты проходящие через нее, расчетное время прибытия и еще кучу другой информации.
 
