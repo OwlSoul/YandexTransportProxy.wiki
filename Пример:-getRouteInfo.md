@@ -1,13 +1,15 @@
 # Пример данных, получаемых методом getRouteInfo
 
-Метод вызывается при "клике " на маршрут общественного транспота.\
+Метод вызывается при "клике " на маршрут общественного транспота.
 
 **Маршрут:** г. Долгопрудный, Автобус 4 \
 *(id = 2b6b_4_bus_default)*
 
+*Ссылка на URL маршрута:*
+
 https://yandex.ru/maps/?ll=37.529114%2C55.959008&masstransit%5BrouteId%5D=2b6b_4_bus_default&masstransit%5BstopId%5D=stop__9675080&masstransit%5BthreadId%5D=2b6bA_4_bus_default&mode=stop&routeId=2b6b_4_bus_default&z=14
 
-Оригинальная ссылка запроса:
+*Оригинальная ссылка запроса:*
 
 https://yandex.ru/maps/api/masstransit/getRouteInfo?ajax=1&csrfToken=20efecca34ef214bd7b15da8163e1b0734aa8632%3A1552651717694&locale=ru_RU&routeId=2b6b_4_bus_default&sessionId=1552651717561_661304&skipApplyBounds=true&threadId=2b6bB_4_bus_default
 
