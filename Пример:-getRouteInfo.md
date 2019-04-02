@@ -1,5 +1,10 @@
 # Пример данных, получаемых методом getRouteInfo
 
+Оригинальная ссылка:
+https://yandex.ru/maps/api/masstransit/getRouteInfo?ajax=1&csrfToken=20efecca34ef214bd7b15da8163e1b0734aa8632%3A1552651717694&locale=ru_RU&routeId=2b6b_4_bus_default&sessionId=1552651717561_661304&skipApplyBounds=true&threadId=2b6bB_4_bus_default
+
+Данные содержат информацию об остановках, входящих в маршрут, и его траекторию. Это самый здоровый и толстый JSON из всех, которые приходят в ответ.
+
 [Открыть в отдельной вкладке](http://owlsoul.biz.tm/YandexTransportProxy/json/getRouteInfo.json)
 
 [Посмотреть в Online JSON Viewer](http://jsonviewer.stack.hu/#http://owlsoul.biz.tm/YandexTransportProxy/json/getRouteInfo.json)
