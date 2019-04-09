@@ -1,1 +1,1 @@
-Yandex Transport Proxy wiki
+Wiki: Yandex Transport Proxy
