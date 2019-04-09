@@ -30,7 +30,7 @@ https://yandex.ru/maps/213/moscow/?ll=37.679286,55.772522&masstransit[routeId]=B
 | Параметр | Зона ответственности | Значение |
 | ------ | ------- | ------ |
 | **ll** | Географические координаты, необязательны, подставляются автоматически | 37.679286,55.772527 |
-| *masstransit[routeId]** | ID маршрута | B_tramway_default |
+| **masstransit[routeId]** | ID маршрута | B_tramway_default |
 | **masstransit[stopId]** | ID остановки, не обязательно | stop__9643291 |
 | **masstransit[threadId]** | Назначение не ясно (ID потока?), похоже не обязательно | BA_tramway_default |
 | **mode** | Режим отображения, необязателен, подставится автоматически | stop | 
