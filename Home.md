@@ -5,7 +5,7 @@ YandexTransportProxy - своеборазный "Прокси-Сервер" дя
 ## Заметки
 * [Заметка: Формат Yandex URL](https://github.com/OwlSoul/YandexTransportProxy/wiki/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0:-%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82-Yandex-URL)
 
-## Примеры ответов Yandex Masstransit API.
+## Примеры ответов Yandex Masstransit API
 * [Метод getStopInfo](https://github.com/OwlSoul/YandexTransportProxy/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80:-getStopInfo)
 * [Метод getRouteInfo](https://github.com/OwlSoul/YandexTransportProxy/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80:-getRouteInfo)
 * [Метод getVehiclesInfo](https://github.com/OwlSoul/YandexTransportProxy/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80:-getVehiclesInfo)
