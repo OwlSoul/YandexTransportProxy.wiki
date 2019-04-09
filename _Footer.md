@@ -1,4 +1,1 @@
- /\_/\ \
-((@v@)) \
-():::() \
- VV-VV
+Yandex Transport Proxy wiki
