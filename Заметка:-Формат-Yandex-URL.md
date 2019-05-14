@@ -25,12 +25,12 @@ https://yandex.ru/maps/213/moscow/?masstransit[stopId]=stop__10187979
 ## Б. Маршрут общественного транспорта:
 ### Трамвай Б, остановка "Бауманская", Москва.
 
-https://yandex.ru/maps/213/moscow/?ll=37.679286,55.772522&masstransit[routeId]=B_tramway_default&masstransit[stopId]=stop__9643291&masstransit[threadId]=BA_tramway_default&mode=stop&z=18
+https://yandex.ru/maps/213/moscow/?ll=37.679286,55.772522&masstransit[routeId]=B_tramway_default&masstransit[lineId]=stop__9643291&masstransit[threadId]=BA_tramway_default&mode=stop&z=18
 
 | Параметр | Зона ответственности | Значение |
 | ------ | ------- | ------ |
 | **ll** | Географические координаты, необязательны, подставляются автоматически | 37.679286,55.772527 |
-| **masstransit[routeId]** | ID маршрута, обязательный параметр | B_tramway_default |
+| **masstransit[lineId]** | ID маршрута, обязательный параметр | B_tramway_default |
 | **masstransit[stopId]** | ID остановки, не обязательно | stop__9643291 |
 | **masstransit[threadId]** | ID "направления" (грубо говоря, обычно это "Туда" или "обратно"). Строго обязательный параметр, но ответ от getRouteInfo приходит со всеми "направлениями" внутри | BA_tramway_default |
 | **mode** | Режим отображения, необязателен, подставится автоматически | stop | 
@@ -38,5 +38,5 @@ https://yandex.ru/maps/213/moscow/?ll=37.679286,55.772522&masstransit[routeId]=B
 
 Минимальный URL для запроса информации о маршруте:
 
-https://yandex.ru/maps/213/moscow/?&masstransit[routeId]=B_tramway_default&masstransit[threadId]=BA_tramway_default
+https://yandex.ru/maps/213/moscow/?&masstransit[lineId]=B_tramway_default&masstransit[threadId]=BA_tramway_default
 
